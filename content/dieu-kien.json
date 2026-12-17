@@ -1,0 +1,87 @@
+{
+  "_ghi_chu": "BẢN NHÁP cho công cụ kiểm tra điều kiện. Tổng hợp từ Luật Nhà ở 2023, Nghị định 100/2024/NĐ-CP (đã sửa bởi NĐ 261/2025 và NĐ 54/2026, hiệu lực 09/02/2026) qua báo chí và Cổng TTĐT Chính phủ. Chưa đọc được văn bản gốc nên chủ công ty/luật sư PHẢI đối chiếu trước khi công bố. Một số báo có tiêu đề nêu mức trần thu nhập 25/50/35 triệu từ 2026 nhưng hai nguồn chính thống đã đọc vẫn ghi 15/30 triệu: chưa kết luận được.",
+  "cap_nhat": "2026-12-17",
+  "ket_qua_chi_la_goi_y": true,
+  "cau_hoi": [
+    {
+      "id": "doi_tuong",
+      "hoi": "Bạn thuộc nhóm đối tượng nào?",
+      "loai": "chon-mot",
+      "lua_chon": [
+        {"gia_tri": "thu-nhap-thap-do-thi", "nhan": "Người thu nhập thấp tại khu vực đô thị"},
+        {"gia_tri": "cong-nhan", "nhan": "Công nhân, người lao động tại doanh nghiệp, hợp tác xã"},
+        {"gia_tri": "can-bo-cong-chuc", "nhan": "Cán bộ, công chức, viên chức"},
+        {"gia_tri": "uu-tien", "nhan": "Người có công, thân nhân liệt sĩ, người khuyết tật, người bị thu hồi đất, lực lượng vũ trang..."},
+        {"gia_tri": "khac", "nhan": "Nhóm khác / chưa rõ"}
+      ]
+    },
+    {
+      "id": "hon_nhan",
+      "hoi": "Tình trạng hôn nhân?",
+      "loai": "chon-mot",
+      "lua_chon": [
+        {"gia_tri": "doc-than", "nhan": "Độc thân"},
+        {"gia_tri": "ket-hon", "nhan": "Đã kết hôn"}
+      ]
+    },
+    {
+      "id": "thu_nhap",
+      "hoi": "Thu nhập thực nhận hàng tháng (người đứng đơn; nếu đã kết hôn thì cộng cả vợ/chồng)?",
+      "loai": "so-trieu-dong"
+    },
+    {
+      "id": "nha_o",
+      "hoi": "Tình trạng nhà ở của bạn (và vợ/chồng)?",
+      "loai": "chon-mot",
+      "lua_chon": [
+        {"gia_tri": "chua-co", "nhan": "Chưa có nhà ở (kể cả đã có đất nhưng chưa có nhà)"},
+        {"gia_tri": "co-nha-dien-tich-thap", "nhan": "Có nhà nhưng diện tích bình quân đầu người dưới 15 m² sàn"},
+        {"gia_tri": "co-nha-du-rong", "nhan": "Đã có nhà, diện tích đủ rộng"},
+        {"gia_tri": "da-huong-ho-tro", "nhan": "Đã được hưởng chính sách hỗ trợ nhà ở của Nhà nước"}
+      ]
+    },
+    {
+      "id": "cu_tru",
+      "hoi": "Bạn có đăng ký thường trú hoặc tạm trú tại nơi có dự án (Khánh Hòa) không?",
+      "loai": "chon-mot",
+      "lua_chon": [
+        {"gia_tri": "co", "nhan": "Có"},
+        {"gia_tri": "khong", "nhan": "Không / chưa chắc"}
+      ]
+    }
+  ],
+  "quy_tac": {
+    "tran_thu_nhap_doc_than_trieu": 15,
+    "tran_thu_nhap_ket_hon_trieu": 30,
+    "dien_tich_binh_quan_toi_da_m2": 15,
+    "nhan_xet": {
+      "co-the-du": "Theo thông tin bạn nhập, bạn CÓ THỂ đủ điều kiện sơ bộ. Cần nhân viên và cơ quan có thẩm quyền xác nhận.",
+      "can-xem-lai": "Có điểm cần xem lại. Hãy để lại số điện thoại để nhân viên giải thích cụ thể.",
+      "co-the-chua-du": "Theo thông tin bạn nhập, bạn CÓ THỂ CHƯA đủ điều kiện. Để chắc chắn, hãy để lại số điện thoại để nhân viên kiểm tra các trường hợp ngoại lệ."
+    },
+    "logic": [
+      "Nếu nha_o = da-huong-ho-tro hoặc co-nha-du-rong: co-the-chua-du (lý do: điều kiện về nhà ở).",
+      "Nếu thu_nhap vượt trần (độc thân > 15 triệu; kết hôn > 30 triệu): co-the-chua-du (lý do: điều kiện thu nhập). Riêng nhóm 'uu-tien' không áp dụng điều kiện thu nhập như nhóm khác: trả về can-xem-lai.",
+      "Nếu doi_tuong = khac: can-xem-lai.",
+      "Nếu cu_tru = khong: can-xem-lai (điều kiện cư trú theo từng dự án/Luật Cư trú, cần xác nhận).",
+      "Còn lại: co-the-du."
+    ]
+  },
+  "luu_y": [
+    "Điều kiện thu nhập tính trong 1 năm liền kề kể từ thời điểm nộp hồ sơ hợp lệ.",
+    "Người thu nhập thấp ở đô thị không có hợp đồng lao động: tự kê khai, cam kết thu nhập; Công an cấp xã xác nhận (theo NĐ 54/2026).",
+    "Không được đăng ký đồng thời nhiều dự án trong cùng thời điểm.",
+    "Mức trần thu nhập và các điều kiện có thể thay đổi: luôn đối chiếu văn bản mới nhất."
+  ],
+  "nguon": [
+    "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-54-2026-nd-cp-quy-dinh-moi-ve-mua-ban-thue-mua-cho-thue-gia-nha-o-xa-hoi-119260220165054643.htm",
+    "https://www.vietnamplus.vn/sua-doi-mo-rong-dieu-kien-thu-tuc-va-uu-dai-ve-nha-o-xa-hoi-post1093330.vnp",
+    "https://luatvietnam.vn/tin-van-ban-moi/thu-nhap-tu-duoi-15-trieu-dong-thang-moi-duoc-mua-nha-o-xa-hoi-186-98642-article.html"
+  ],
+  "can_xac_minh": [
+    "Mức trần thu nhập hiện hành (15/30 triệu hay mức mới)",
+    "Ngưỡng 15 m²/người (lấy từ NĐ 100/2024 qua tóm tắt tìm kiếm)",
+    "Điều kiện cư trú chi tiết",
+    "Quy định thời hạn giữ nhà trước khi bán lại (chưa tìm thấy)"
+  ]
+}

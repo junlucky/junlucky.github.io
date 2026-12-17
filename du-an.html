@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dự án nhà ở xã hội Khánh Hòa | Nhà Ở Xã Hội Khánh Hòa</title>
+<meta name="description" content="Danh sách dự án nhà ở xã hội tại Khánh Hòa, lọc theo khu vực và tình trạng nhận hồ sơ, xem giá, số căn và thời hạn.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/logo.webp" type="image/webp">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body data-page="duan">
+<a class="skip" href="#main">Bỏ qua đến nội dung chính</a>
+<div id="site-header"></div>
+<main id="main" tabindex="-1">
+<div id="crumb"></div>
+<section class="pagehead"><div class="container"><h1 id="page-h1">Dự án nhà ở xã hội tại Khánh Hòa</h1><p id="page-sub">Lọc theo khu vực và tình trạng. Thông tin thiếu hoặc mâu thuẫn giữa các nguồn được ghi rõ.</p></div></section>
+<div class="container layout"><div class="content">
+<section class="sec"><h2 class="sec-title">Giới thiệu</h2><p class="muted" id="cap-nhat"></p><div class="note-box">Thông tin được tổng hợp từ báo chí và nguồn công khai. Hình minh họa tòa nhà chỉ thể hiện số tầng theo thông tin tiến độ (nếu có), không phải ảnh thực tế.</div></section><section class="sec"><h2 class="sec-title">Sơ đồ khu vực</h2><div id="map-host"></div></section><section class="sec"><h2 class="sec-title">Danh sách dự án</h2><div class="filters"><div class="field"><label for="f-kv">Khu vực</label><select id="f-kv"></select></div><div class="field"><label for="f-tt">Tình trạng</label><select id="f-tt"></select></div><div><button type="button" class="btn btn-ghost" id="f-reset">Xóa bộ lọc</button></div></div>
+<p class="count-line" id="count" role="status"></p><div id="proj-list"><p>Đang tải dự án...</p></div>
+<div class="tray" id="tray" hidden><span>Đã chọn <strong id="tray-n">0</strong> dự án để so sánh (tối đa 3)</span><a class="btn btn-primary btn-sm" id="tray-go" href="so-sanh.html">Xem bảng so sánh</a></div></section><section class="sec"><h2 class="sec-title">Bảng tổng hợp</h2><div class="tbl-wrap" tabindex="0" role="region" aria-label="Bảng tổng hợp dự án"><table class="tbl-min"><caption>Các dự án theo bộ lọc hiện tại</caption><thead><tr><th scope="col">Ký hiệu</th><th scope="col">Dự án</th><th scope="col">Khu vực</th><th scope="col">Tổng số căn</th><th scope="col">Tình trạng</th><th scope="col">Thời gian nhận hồ sơ</th></tr></thead><tbody id="proj-tbl"></tbody></table></div></section><section class="sec"><h2 class="sec-title">Lịch hạn nhận hồ sơ</h2><div id="timeline"></div></section>
+</div><aside class="sidebar" id="sidebar" aria-label="Thông tin bên lề"></aside></div>
+</main>
+<div id="site-footer"></div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+{
+  "_ghi_chu": "BẢN NHÁP từ Nghị định 100/2024/NĐ-CP (Điều 38) đã sửa bởi NĐ 54/2026 qua Cổng TTĐT Chính phủ và VietnamPlus. Chủ công ty/luật sư cần đối chiếu văn bản gốc. Mục 'can_xac_minh' là điểm chưa chắc.",
+  "cap_nhat": "2026-12-17",
+  "cac_buoc": [
+    {"so": 1, "tieu_de": "Theo dõi thông báo dự án", "mo_ta": "Chủ đầu tư phải công khai thông tin dự án (số căn, diện tích, giá, thời gian nhận hồ sơ) trên trang của Sở Xây dựng và UBND cấp xã, đồng thời đăng báo địa phương. Thông tin được công khai tối thiểu 30 ngày trước khi nhận hồ sơ."},
+    {"so": 2, "tieu_de": "Kiểm tra điều kiện và xin giấy xác nhận", "mo_ta": "Đối chiếu đối tượng, nhà ở, thu nhập, cư trú; xin các giấy xác nhận cần thiết (giấy chứng minh đối tượng có giá trị 12 tháng; xác nhận chưa có nhà ở; xác nhận thu nhập)."},
+    {"so": 3, "tieu_de": "Nộp hồ sơ cho chủ đầu tư", "mo_ta": "Nộp trực tiếp, trực tuyến, qua bưu chính hoặc qua cơ quan/doanh nghiệp nơi làm việc. Thời gian nhận hồ sơ tối thiểu 30 ngày. Không được đăng ký nhiều dự án cùng thời điểm."},
+    {"so": 4, "tieu_de": "Xét duyệt và công khai danh sách", "mo_ta": "Chủ đầu tư lập danh sách đăng ký, gửi Sở Xây dựng kiểm tra việc đã hưởng chính sách nhà ở; công khai danh sách hồ sơ đủ điều kiện, trả lại hồ sơ không đủ điều kiện kèm lý do."},
+    {"so": 5, "tieu_de": "Bốc thăm (nếu hồ sơ nhiều hơn số căn)", "mo_ta": "Có đại diện Sở Xây dựng, UBND và Công an cấp xã giám sát. Nhóm ưu tiên (người có công, thân nhân liệt sĩ, người khuyết tật, người được tái định cư, nữ giới) được ưu tiên theo quy định. Nếu hồ sơ không vượt số căn thì mua bán theo thỏa thuận."},
+    {"so": 6, "tieu_de": "Ký hợp đồng mua bán", "mo_ta": "Khi nhà đủ điều kiện bán theo pháp luật kinh doanh bất động sản, chủ đầu tư ký hợp đồng với khách hàng và công khai danh sách khách đã ký."}
+  ],
+  "ho_so_chung": [
+    {"muc": "Đơn đăng ký mua nhà ở xã hội (Mẫu số 01, Phụ lục II, NĐ 54/2026)", "ghi_chu": "Bản mới nhất lấy từ chủ đầu tư hoặc Cổng thông tin chính phủ"},
+    {"muc": "Giấy tờ chứng minh đối tượng và điều kiện được hưởng hỗ trợ", "ghi_chu": "Có giá trị 12 tháng kể từ ngày xác nhận"},
+    {"muc": "Giấy xác nhận điều kiện về nhà ở (chưa có nhà ở)", "ghi_chu": "Cơ quan cấp Giấy chứng nhận quyền sử dụng đất tại tỉnh có dự án xác nhận trong 7 ngày (khi vợ/chồng không có tên hoặc thông tin nhà ở trên giấy chứng nhận)"},
+    {"muc": "Giấy xác nhận điều kiện về thu nhập", "ghi_chu": "Người có hợp đồng lao động: bảng lương do cơ quan/doanh nghiệp xác nhận (cần xác minh biểu mẫu). Người không có hợp đồng lao động: tự kê khai, cam kết; Công an cấp xã xác nhận trong 7 ngày"},
+    {"muc": "Cam kết chưa được hưởng chính sách hỗ trợ nhà ở của Nhà nước", "ghi_chu": "Chịu trách nhiệm về điều kiện tại thời điểm ký hợp đồng mua bán"},
+    {"muc": "Căn cước công dân (bản sao/mang bản chính để đối chiếu)", "ghi_chu": "Của người đứng đơn và vợ/chồng"},
+    {"muc": "Giấy đăng ký kết hôn hoặc xác nhận tình trạng hôn nhân", "ghi_chu": "Cần xác minh yêu cầu cụ thể"},
+    {"muc": "Giấy tờ xác nhận cư trú (nếu dự án yêu cầu)", "ghi_chu": "Cần xác minh yêu cầu cụ thể theo thông báo của từng chủ đầu tư"}
+  ],
+  "ho_so_theo_doi_tuong": {
+    "thu-nhap-thap-do-thi": "Nếu không có hợp đồng lao động: đơn đề nghị xác nhận thu nhập gửi Công an cấp xã nơi thường trú, tạm trú hoặc nơi ở hiện tại.",
+    "cong-nhan": "Xác nhận của doanh nghiệp/hợp tác xã nơi làm việc về đối tượng và thu nhập (cần xác minh biểu mẫu).",
+    "can-bo-cong-chuc": "Xác nhận của cơ quan, đơn vị nơi làm việc (cần xác minh biểu mẫu).",
+    "uu-tien": "Giấy tờ chứng minh thuộc diện ưu tiên (người có công, thân nhân liệt sĩ, khuyết tật...) hoặc xác nhận của UBND cấp xã nơi bị thu hồi đất (xác nhận trong 7 ngày)."
+  },
+  "loi_thuong_gap": [
+    "Nộp thiếu giấy xác nhận hoặc giấy xác nhận quá hạn hiệu lực (giấy chứng minh đối tượng chỉ có giá trị 12 tháng).",
+    "Đăng ký đồng thời nhiều dự án trong cùng thời điểm.",
+    "Dùng biểu mẫu cũ không còn hiệu lực (ví dụ đơn theo mẫu trước NĐ 54/2026).",
+    "Khai không khớp giữa các giấy tờ (họ tên, số định danh, nơi cư trú).",
+    "Nộp sau thời hạn tiếp nhận của chủ đầu tư (ví dụ đợt 3 dự án CT-01 kết thúc 30/01/2027)."
+  ],
+  "can_xac_minh": [
+    "Biểu mẫu xác nhận thu nhập cho người có hợp đồng lao động",
+    "Giấy tờ về hôn nhân và cư trú",
+    "Thời hạn giữ nhà trước khi bán lại (chưa tìm thấy)",
+    "Toàn văn NĐ 54/2026: https://xdcs.cdnchinhphu.vn/446259493575335936/2026/2/20/54-ndcp-signed-1771580776817241696322.pdf"
+  ],
+  "nguon": [
+    "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-54-2026-nd-cp-quy-dinh-moi-ve-mua-ban-thue-mua-cho-thue-gia-nha-o-xa-hoi-119260220165054643.htm",
+    "https://www.vietnamplus.vn/sua-doi-mo-rong-dieu-kien-thu-tuc-va-uu-dai-ve-nha-o-xa-hoi-post1093330.vnp"
+  ]
+}
